@@ -1,0 +1,1 @@
+Testes realizados através de 'npx ts-node src/testeJornadas.ts'
